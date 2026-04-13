@@ -1,0 +1,21 @@
+# Entorno virtual
+venv/
+env/
+myvenv
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Modelos pesados (opcional)
+# *.pt

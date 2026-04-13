@@ -1,0 +1,241 @@
+timestamp,exercise_name,category,weight_kg,reps_to_failure,tempo_style,time_under_tension_sec,rpe,perceived_fatigue
+2026-01-01,Standard Pushup,Bodyweight,0.0,13,Very Slow,195,10,4
+2026-01-01,Dumbbell Chest Press,Dumbbell,5.0,13,Very Slow,195,10,3
+2026-01-01,Single-Arm Dumbbell Row,Dumbbell,5.0,11,Slow 4-2-4,110,10,4
+2026-01-01,Dumbbell Lateral Raise,Dumbbell,5.0,10,Very Slow,150,10,3
+2026-01-01,Dumbbell Bicep Curl,Dumbbell,5.0,12,Slow 4-2-4,120,10,1
+2026-01-01,Dumbbell Goblet Squat,Dumbbell,5.0,14,Very Slow,210,10,4
+2026-01-04,Standard Pushup,Bodyweight,0.0,13,Slow 4-2-4,130,10,3
+2026-01-04,Dumbbell Chest Press,Dumbbell,5.0,14,Slow 4-2-4,140,10,3
+2026-01-04,Single-Arm Dumbbell Row,Dumbbell,5.0,13,Very Slow,195,10,3
+2026-01-04,Dumbbell Lateral Raise,Dumbbell,5.0,11,Normal,22,10,2
+2026-01-04,Dumbbell Bicep Curl,Dumbbell,5.0,14,Normal,28,10,4
+2026-01-04,Dumbbell Goblet Squat,Dumbbell,5.0,12,Very Slow,180,10,5
+2026-01-07,Standard Pushup,Bodyweight,0.0,12,Very Slow,180,10,5
+2026-01-07,Dumbbell Chest Press,Dumbbell,5.0,12,Slow 4-2-4,120,10,3
+2026-01-07,Single-Arm Dumbbell Row,Dumbbell,5.0,10,Normal,20,10,4
+2026-01-07,Dumbbell Lateral Raise,Dumbbell,5.0,14,Slow 4-2-4,140,10,2
+2026-01-07,Dumbbell Bicep Curl,Dumbbell,5.0,11,Very Slow,165,10,3
+2026-01-07,Dumbbell Goblet Squat,Dumbbell,5.0,10,Slow 4-2-4,100,10,4
+2026-01-10,Standard Pushup,Bodyweight,0.0,10,Normal,20,10,3
+2026-01-10,Dumbbell Chest Press,Dumbbell,5.0,11,Normal,22,10,2
+2026-01-10,Single-Arm Dumbbell Row,Dumbbell,5.0,13,Very Slow,195,10,3
+2026-01-10,Dumbbell Lateral Raise,Dumbbell,5.0,14,Normal,28,10,4
+2026-01-10,Dumbbell Bicep Curl,Dumbbell,5.0,14,Normal,28,10,1
+2026-01-10,Dumbbell Goblet Squat,Dumbbell,5.0,10,Very Slow,150,10,1
+2026-01-13,Standard Pushup,Bodyweight,0.0,12,Very Slow,180,10,1
+2026-01-13,Dumbbell Chest Press,Dumbbell,5.0,11,Normal,22,10,4
+2026-01-13,Single-Arm Dumbbell Row,Dumbbell,5.0,14,Very Slow,210,10,5
+2026-01-13,Dumbbell Lateral Raise,Dumbbell,5.0,15,Slow 4-2-4,150,10,1
+2026-01-13,Dumbbell Bicep Curl,Dumbbell,5.0,14,Slow 4-2-4,140,10,4
+2026-01-13,Dumbbell Goblet Squat,Dumbbell,5.0,11,Very Slow,165,10,3
+2026-01-16,Standard Pushup,Bodyweight,0.0,13,Slow 4-2-4,130,10,2
+2026-01-16,Dumbbell Chest Press,Dumbbell,5.0,14,Very Slow,210,10,4
+2026-01-16,Single-Arm Dumbbell Row,Dumbbell,5.0,12,Slow 4-2-4,120,10,1
+2026-01-16,Dumbbell Lateral Raise,Dumbbell,5.0,14,Very Slow,210,10,3
+2026-01-16,Dumbbell Bicep Curl,Dumbbell,5.0,11,Slow 4-2-4,110,10,2
+2026-01-16,Dumbbell Goblet Squat,Dumbbell,5.0,14,Slow 4-2-4,140,10,5
+2026-01-19,Standard Pushup,Bodyweight,0.0,12,Very Slow,180,10,3
+2026-01-19,Dumbbell Chest Press,Dumbbell,5.0,14,Very Slow,210,10,3
+2026-01-19,Single-Arm Dumbbell Row,Dumbbell,5.0,15,Normal,30,10,1
+2026-01-19,Dumbbell Lateral Raise,Dumbbell,5.0,15,Normal,30,10,1
+2026-01-19,Dumbbell Bicep Curl,Dumbbell,5.0,12,Normal,24,10,4
+2026-01-19,Dumbbell Goblet Squat,Dumbbell,5.0,13,Very Slow,195,10,3
+2026-01-22,Standard Pushup,Bodyweight,0.0,15,Very Slow,225,10,1
+2026-01-22,Dumbbell Chest Press,Dumbbell,5.0,12,Slow 4-2-4,120,10,1
+2026-01-22,Single-Arm Dumbbell Row,Dumbbell,5.0,11,Normal,22,10,1
+2026-01-22,Dumbbell Lateral Raise,Dumbbell,5.0,12,Slow 4-2-4,120,10,5
+2026-01-22,Dumbbell Bicep Curl,Dumbbell,5.0,11,Normal,22,10,5
+2026-01-22,Dumbbell Goblet Squat,Dumbbell,5.0,14,Normal,28,10,3
+2026-01-25,Standard Pushup,Bodyweight,0.0,13,Slow 4-2-4,130,10,2
+2026-01-25,Dumbbell Chest Press,Dumbbell,5.0,16,Very Slow,240,10,3
+2026-01-25,Single-Arm Dumbbell Row,Dumbbell,5.0,13,Very Slow,195,10,4
+2026-01-25,Dumbbell Lateral Raise,Dumbbell,5.0,16,Very Slow,240,10,2
+2026-01-25,Dumbbell Bicep Curl,Dumbbell,5.0,16,Very Slow,240,10,4
+2026-01-25,Dumbbell Goblet Squat,Dumbbell,5.0,15,Slow 4-2-4,150,10,5
+2026-01-28,Standard Pushup,Bodyweight,0.0,13,Slow 4-2-4,130,10,4
+2026-01-28,Dumbbell Chest Press,Dumbbell,5.0,12,Very Slow,180,10,3
+2026-01-28,Single-Arm Dumbbell Row,Dumbbell,5.0,16,Slow 4-2-4,160,10,2
+2026-01-28,Dumbbell Lateral Raise,Dumbbell,5.0,13,Normal,26,10,5
+2026-01-28,Dumbbell Bicep Curl,Dumbbell,5.0,12,Very Slow,180,10,4
+2026-01-28,Dumbbell Goblet Squat,Dumbbell,5.0,13,Very Slow,195,10,3
+2026-01-31,Standard Pushup,Bodyweight,0.0,15,Slow 4-2-4,150,10,1
+2026-01-31,Dumbbell Chest Press,Dumbbell,5.0,12,Very Slow,180,10,3
+2026-01-31,Single-Arm Dumbbell Row,Dumbbell,5.0,13,Slow 4-2-4,130,10,2
+2026-01-31,Dumbbell Lateral Raise,Dumbbell,5.0,16,Very Slow,240,10,5
+2026-01-31,Dumbbell Bicep Curl,Dumbbell,5.0,16,Slow 4-2-4,160,10,2
+2026-01-31,Dumbbell Goblet Squat,Dumbbell,5.0,12,Slow 4-2-4,120,10,4
+2026-02-03,Standard Pushup,Bodyweight,0.0,13,Slow 4-2-4,130,10,4
+2026-02-03,Dumbbell Chest Press,Dumbbell,5.0,14,Normal,28,10,1
+2026-02-03,Single-Arm Dumbbell Row,Dumbbell,5.0,16,Slow 4-2-4,160,10,5
+2026-02-03,Dumbbell Lateral Raise,Dumbbell,5.0,14,Normal,28,10,4
+2026-02-03,Dumbbell Bicep Curl,Dumbbell,5.0,15,Slow 4-2-4,150,10,5
+2026-02-03,Dumbbell Goblet Squat,Dumbbell,5.0,12,Very Slow,180,10,4
+2026-02-06,Standard Pushup,Bodyweight,0.0,13,Very Slow,195,10,4
+2026-02-06,Dumbbell Chest Press,Dumbbell,5.0,14,Very Slow,210,10,5
+2026-02-06,Single-Arm Dumbbell Row,Dumbbell,5.0,16,Normal,32,10,3
+2026-02-06,Dumbbell Lateral Raise,Dumbbell,5.0,13,Normal,26,10,5
+2026-02-06,Dumbbell Bicep Curl,Dumbbell,5.0,17,Normal,34,10,4
+2026-02-06,Dumbbell Goblet Squat,Dumbbell,5.0,17,Very Slow,255,10,1
+2026-02-09,Standard Pushup,Bodyweight,0.0,17,Normal,34,10,5
+2026-02-09,Dumbbell Chest Press,Dumbbell,5.0,15,Very Slow,225,10,5
+2026-02-09,Single-Arm Dumbbell Row,Dumbbell,5.0,17,Slow 4-2-4,170,10,5
+2026-02-09,Dumbbell Lateral Raise,Dumbbell,5.0,15,Very Slow,225,10,1
+2026-02-09,Dumbbell Bicep Curl,Dumbbell,5.0,15,Normal,30,10,3
+2026-02-09,Dumbbell Goblet Squat,Dumbbell,5.0,15,Very Slow,225,10,3
+2026-02-12,Standard Pushup,Bodyweight,0.0,14,Normal,28,10,5
+2026-02-12,Dumbbell Chest Press,Dumbbell,5.0,13,Normal,26,10,5
+2026-02-12,Single-Arm Dumbbell Row,Dumbbell,5.0,14,Very Slow,210,10,2
+2026-02-12,Dumbbell Lateral Raise,Dumbbell,5.0,17,Slow 4-2-4,170,10,1
+2026-02-12,Dumbbell Bicep Curl,Dumbbell,5.0,15,Slow 4-2-4,150,10,5
+2026-02-12,Dumbbell Goblet Squat,Dumbbell,5.0,16,Slow 4-2-4,160,10,5
+2026-02-15,Standard Pushup,Bodyweight,0.0,15,Slow 4-2-4,150,10,5
+2026-02-15,Dumbbell Chest Press,Dumbbell,5.0,15,Normal,30,10,4
+2026-02-15,Single-Arm Dumbbell Row,Dumbbell,5.0,13,Normal,26,10,4
+2026-02-15,Dumbbell Lateral Raise,Dumbbell,5.0,15,Very Slow,225,10,3
+2026-02-15,Dumbbell Bicep Curl,Dumbbell,5.0,15,Very Slow,225,10,5
+2026-02-15,Dumbbell Goblet Squat,Dumbbell,5.0,16,Very Slow,240,10,5
+2026-02-18,Standard Pushup,Bodyweight,0.0,17,Normal,34,10,1
+2026-02-18,Dumbbell Chest Press,Dumbbell,5.0,15,Slow 4-2-4,150,10,1
+2026-02-18,Single-Arm Dumbbell Row,Dumbbell,5.0,17,Normal,34,10,3
+2026-02-18,Dumbbell Lateral Raise,Dumbbell,5.0,17,Very Slow,255,10,2
+2026-02-18,Dumbbell Bicep Curl,Dumbbell,5.0,16,Slow 4-2-4,160,10,1
+2026-02-18,Dumbbell Goblet Squat,Dumbbell,5.0,14,Normal,28,10,1
+2026-02-21,Standard Pushup,Bodyweight,0.0,16,Slow 4-2-4,160,10,3
+2026-02-21,Dumbbell Chest Press,Dumbbell,5.0,17,Slow 4-2-4,170,10,1
+2026-02-21,Single-Arm Dumbbell Row,Dumbbell,5.0,16,Normal,32,10,3
+2026-02-21,Dumbbell Lateral Raise,Dumbbell,5.0,18,Very Slow,270,10,5
+2026-02-21,Dumbbell Bicep Curl,Dumbbell,5.0,17,Normal,34,10,4
+2026-02-21,Dumbbell Goblet Squat,Dumbbell,5.0,16,Slow 4-2-4,160,10,5
+2026-02-24,Standard Pushup,Bodyweight,0.0,18,Very Slow,270,10,2
+2026-02-24,Dumbbell Chest Press,Dumbbell,5.0,14,Normal,28,10,4
+2026-02-24,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Normal,36,10,4
+2026-02-24,Dumbbell Lateral Raise,Dumbbell,5.0,14,Slow 4-2-4,140,10,2
+2026-02-24,Dumbbell Bicep Curl,Dumbbell,5.0,17,Very Slow,255,10,4
+2026-02-24,Dumbbell Goblet Squat,Dumbbell,5.0,17,Very Slow,255,10,1
+2026-02-27,Standard Pushup,Bodyweight,0.0,16,Slow 4-2-4,160,10,5
+2026-02-27,Dumbbell Chest Press,Dumbbell,5.0,14,Normal,28,10,3
+2026-02-27,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Very Slow,270,10,5
+2026-02-27,Dumbbell Lateral Raise,Dumbbell,5.0,17,Very Slow,255,10,5
+2026-02-27,Dumbbell Bicep Curl,Dumbbell,5.0,18,Slow 4-2-4,180,10,4
+2026-02-27,Dumbbell Goblet Squat,Dumbbell,5.0,14,Normal,28,10,1
+2026-03-02,Standard Pushup,Bodyweight,0.0,18,Normal,36,10,5
+2026-03-02,Dumbbell Chest Press,Dumbbell,5.0,17,Normal,34,10,4
+2026-03-02,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Slow 4-2-4,180,10,3
+2026-03-02,Dumbbell Lateral Raise,Dumbbell,5.0,17,Very Slow,255,10,5
+2026-03-02,Dumbbell Bicep Curl,Dumbbell,5.0,19,Slow 4-2-4,190,10,2
+2026-03-02,Dumbbell Goblet Squat,Dumbbell,5.0,16,Slow 4-2-4,160,10,2
+2026-03-05,Standard Pushup,Bodyweight,0.0,15,Normal,30,10,3
+2026-03-05,Dumbbell Chest Press,Dumbbell,5.0,16,Very Slow,240,10,3
+2026-03-05,Single-Arm Dumbbell Row,Dumbbell,5.0,17,Normal,34,10,5
+2026-03-05,Dumbbell Lateral Raise,Dumbbell,5.0,15,Very Slow,225,10,5
+2026-03-05,Dumbbell Bicep Curl,Dumbbell,5.0,17,Normal,34,10,1
+2026-03-05,Dumbbell Goblet Squat,Dumbbell,5.0,19,Normal,38,10,4
+2026-03-08,Standard Pushup,Bodyweight,0.0,19,Slow 4-2-4,190,10,2
+2026-03-08,Dumbbell Chest Press,Dumbbell,5.0,18,Normal,36,10,3
+2026-03-08,Single-Arm Dumbbell Row,Dumbbell,5.0,17,Very Slow,255,10,3
+2026-03-08,Dumbbell Lateral Raise,Dumbbell,5.0,17,Normal,34,10,2
+2026-03-08,Dumbbell Bicep Curl,Dumbbell,5.0,16,Normal,32,10,2
+2026-03-08,Dumbbell Goblet Squat,Dumbbell,5.0,18,Normal,36,10,1
+2026-03-11,Standard Pushup,Bodyweight,0.0,16,Slow 4-2-4,160,10,2
+2026-03-11,Dumbbell Chest Press,Dumbbell,5.0,15,Slow 4-2-4,150,10,2
+2026-03-11,Single-Arm Dumbbell Row,Dumbbell,5.0,19,Very Slow,285,10,4
+2026-03-11,Dumbbell Lateral Raise,Dumbbell,5.0,17,Slow 4-2-4,170,10,4
+2026-03-11,Dumbbell Bicep Curl,Dumbbell,5.0,18,Normal,36,10,1
+2026-03-11,Dumbbell Goblet Squat,Dumbbell,5.0,19,Slow 4-2-4,190,10,1
+2026-03-14,Standard Pushup,Bodyweight,0.0,18,Normal,36,10,5
+2026-03-14,Dumbbell Chest Press,Dumbbell,5.0,16,Normal,32,10,4
+2026-03-14,Single-Arm Dumbbell Row,Dumbbell,5.0,17,Slow 4-2-4,170,10,2
+2026-03-14,Dumbbell Lateral Raise,Dumbbell,5.0,17,Normal,34,10,4
+2026-03-14,Dumbbell Bicep Curl,Dumbbell,5.0,16,Normal,32,10,5
+2026-03-14,Dumbbell Goblet Squat,Dumbbell,5.0,20,Normal,40,10,1
+2026-03-17,Standard Pushup,Bodyweight,0.0,18,Slow 4-2-4,180,10,3
+2026-03-17,Dumbbell Chest Press,Dumbbell,5.0,19,Very Slow,285,10,3
+2026-03-17,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Very Slow,270,10,3
+2026-03-17,Dumbbell Lateral Raise,Dumbbell,5.0,18,Slow 4-2-4,180,10,3
+2026-03-17,Dumbbell Bicep Curl,Dumbbell,5.0,20,Slow 4-2-4,200,10,1
+2026-03-17,Dumbbell Goblet Squat,Dumbbell,5.0,20,Normal,40,10,5
+2026-03-20,Standard Pushup,Bodyweight,0.0,16,Normal,32,10,1
+2026-03-20,Dumbbell Chest Press,Dumbbell,5.0,17,Slow 4-2-4,170,10,2
+2026-03-20,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Normal,36,10,3
+2026-03-20,Dumbbell Lateral Raise,Dumbbell,5.0,18,Slow 4-2-4,180,10,5
+2026-03-20,Dumbbell Bicep Curl,Dumbbell,5.0,16,Normal,32,10,3
+2026-03-20,Dumbbell Goblet Squat,Dumbbell,5.0,18,Normal,36,10,2
+2026-03-23,Standard Pushup,Bodyweight,0.0,19,Very Slow,285,10,5
+2026-03-23,Dumbbell Chest Press,Dumbbell,5.0,17,Very Slow,255,10,1
+2026-03-23,Single-Arm Dumbbell Row,Dumbbell,5.0,16,Normal,32,10,3
+2026-03-23,Dumbbell Lateral Raise,Dumbbell,5.0,19,Slow 4-2-4,190,10,5
+2026-03-23,Dumbbell Bicep Curl,Dumbbell,5.0,19,Normal,38,10,5
+2026-03-23,Dumbbell Goblet Squat,Dumbbell,5.0,20,Very Slow,300,10,5
+2026-03-26,Standard Pushup,Bodyweight,0.0,17,Very Slow,255,10,3
+2026-03-26,Dumbbell Chest Press,Dumbbell,5.0,19,Very Slow,285,10,4
+2026-03-26,Single-Arm Dumbbell Row,Dumbbell,5.0,19,Slow 4-2-4,190,10,4
+2026-03-26,Dumbbell Lateral Raise,Dumbbell,5.0,20,Normal,40,10,2
+2026-03-26,Dumbbell Bicep Curl,Dumbbell,5.0,19,Slow 4-2-4,190,10,4
+2026-03-26,Dumbbell Goblet Squat,Dumbbell,5.0,17,Slow 4-2-4,170,10,2
+2026-03-29,Standard Pushup,Bodyweight,0.0,17,Normal,34,10,3
+2026-03-29,Dumbbell Chest Press,Dumbbell,5.0,19,Normal,38,10,3
+2026-03-29,Single-Arm Dumbbell Row,Dumbbell,5.0,19,Normal,38,10,1
+2026-03-29,Dumbbell Lateral Raise,Dumbbell,5.0,17,Slow 4-2-4,170,10,1
+2026-03-29,Dumbbell Bicep Curl,Dumbbell,5.0,19,Normal,38,10,4
+2026-03-29,Dumbbell Goblet Squat,Dumbbell,5.0,21,Very Slow,315,10,1
+2026-04-01,Standard Pushup,Bodyweight,0.0,20,Very Slow,300,10,4
+2026-04-01,Dumbbell Chest Press,Dumbbell,5.0,20,Slow 4-2-4,200,10,5
+2026-04-01,Single-Arm Dumbbell Row,Dumbbell,5.0,20,Slow 4-2-4,200,10,3
+2026-04-01,Dumbbell Lateral Raise,Dumbbell,5.0,18,Normal,36,10,3
+2026-04-01,Dumbbell Bicep Curl,Dumbbell,5.0,19,Slow 4-2-4,190,10,1
+2026-04-01,Dumbbell Goblet Squat,Dumbbell,5.0,21,Normal,42,10,1
+2026-04-04,Standard Pushup,Bodyweight,0.0,17,Very Slow,255,10,5
+2026-04-04,Dumbbell Chest Press,Dumbbell,5.0,18,Normal,36,10,5
+2026-04-04,Single-Arm Dumbbell Row,Dumbbell,5.0,19,Very Slow,285,10,2
+2026-04-04,Dumbbell Lateral Raise,Dumbbell,5.0,17,Normal,34,10,2
+2026-04-04,Dumbbell Bicep Curl,Dumbbell,5.0,19,Normal,38,10,3
+2026-04-04,Dumbbell Goblet Squat,Dumbbell,5.0,21,Normal,42,10,4
+2026-04-07,Standard Pushup,Bodyweight,0.0,21,Normal,42,10,1
+2026-04-07,Dumbbell Chest Press,Dumbbell,5.0,19,Slow 4-2-4,190,10,2
+2026-04-07,Single-Arm Dumbbell Row,Dumbbell,5.0,22,Very Slow,330,10,5
+2026-04-07,Dumbbell Lateral Raise,Dumbbell,5.0,22,Very Slow,330,10,4
+2026-04-07,Dumbbell Bicep Curl,Dumbbell,5.0,21,Normal,42,10,3
+2026-04-07,Dumbbell Goblet Squat,Dumbbell,5.0,21,Normal,42,10,4
+2026-04-10,Standard Pushup,Bodyweight,0.0,21,Normal,42,10,5
+2026-04-10,Dumbbell Chest Press,Dumbbell,5.0,18,Slow 4-2-4,180,10,1
+2026-04-10,Single-Arm Dumbbell Row,Dumbbell,5.0,18,Normal,36,10,5
+2026-04-10,Dumbbell Lateral Raise,Dumbbell,5.0,18,Slow 4-2-4,180,10,1
+2026-04-10,Dumbbell Bicep Curl,Dumbbell,5.0,21,Normal,42,10,4
+2026-04-10,Dumbbell Goblet Squat,Dumbbell,5.0,18,Slow 4-2-4,180,10,5
+2026-04-13,Standard Pushup,Bodyweight,0.0,19,Slow 4-2-4,190,10,3
+2026-04-13,Dumbbell Chest Press,Dumbbell,5.0,18,Slow 4-2-4,180,10,5
+2026-04-13,Single-Arm Dumbbell Row,Dumbbell,5.0,19,Very Slow,285,10,5
+2026-04-13,Dumbbell Lateral Raise,Dumbbell,5.0,21,Slow 4-2-4,210,10,5
+2026-04-13,Dumbbell Bicep Curl,Dumbbell,5.0,20,Normal,40,10,2
+2026-04-13,Dumbbell Goblet Squat,Dumbbell,5.0,21,Normal,42,10,2
+2026-04-16,Standard Pushup,Bodyweight,0.0,22,Slow 4-2-4,220,10,2
+2026-04-16,Dumbbell Chest Press,Dumbbell,5.0,20,Slow 4-2-4,200,10,2
+2026-04-16,Single-Arm Dumbbell Row,Dumbbell,5.0,22,Normal,44,10,3
+2026-04-16,Dumbbell Lateral Raise,Dumbbell,5.0,21,Slow 4-2-4,210,10,3
+2026-04-16,Dumbbell Bicep Curl,Dumbbell,5.0,21,Very Slow,315,10,5
+2026-04-16,Dumbbell Goblet Squat,Dumbbell,5.0,21,Slow 4-2-4,210,10,3
+2026-04-19,Standard Pushup,Bodyweight,0.0,19,Very Slow,285,10,1
+2026-04-19,Dumbbell Chest Press,Dumbbell,5.0,23,Very Slow,345,10,2
+2026-04-19,Single-Arm Dumbbell Row,Dumbbell,5.0,21,Slow 4-2-4,210,10,2
+2026-04-19,Dumbbell Lateral Raise,Dumbbell,5.0,23,Slow 4-2-4,230,10,2
+2026-04-19,Dumbbell Bicep Curl,Dumbbell,5.0,22,Normal,44,10,3
+2026-04-19,Dumbbell Goblet Squat,Dumbbell,5.0,20,Normal,40,10,1
+2026-04-22,Standard Pushup,Bodyweight,0.0,20,Slow 4-2-4,200,10,3
+2026-04-22,Dumbbell Chest Press,Dumbbell,5.0,22,Very Slow,330,10,5
+2026-04-22,Single-Arm Dumbbell Row,Dumbbell,5.0,21,Very Slow,315,10,5
+2026-04-22,Dumbbell Lateral Raise,Dumbbell,5.0,22,Normal,44,10,4
+2026-04-22,Dumbbell Bicep Curl,Dumbbell,5.0,22,Slow 4-2-4,220,10,2
+2026-04-22,Dumbbell Goblet Squat,Dumbbell,5.0,23,Very Slow,345,10,5
+2026-04-25,Standard Pushup,Bodyweight,0.0,22,Very Slow,330,10,2
+2026-04-25,Dumbbell Chest Press,Dumbbell,5.0,22,Normal,44,10,2
+2026-04-25,Single-Arm Dumbbell Row,Dumbbell,5.0,21,Very Slow,315,10,2
+2026-04-25,Dumbbell Lateral Raise,Dumbbell,5.0,23,Very Slow,345,10,1
+2026-04-25,Dumbbell Bicep Curl,Dumbbell,5.0,19,Slow 4-2-4,190,10,1
+2026-04-25,Dumbbell Goblet Squat,Dumbbell,5.0,21,Normal,42,10,3
+2026-04-28,Standard Pushup,Bodyweight,0.0,19,Normal,38,10,1
+2026-04-28,Dumbbell Chest Press,Dumbbell,5.0,23,Slow 4-2-4,230,10,3
+2026-04-28,Single-Arm Dumbbell Row,Dumbbell,5.0,23,Very Slow,345,10,4
+2026-04-28,Dumbbell Lateral Raise,Dumbbell,5.0,21,Normal,42,10,4
+2026-04-28,Dumbbell Bicep Curl,Dumbbell,5.0,20,Very Slow,300,10,5
+2026-04-28,Dumbbell Goblet Squat,Dumbbell,5.0,20,Very Slow,300,10,4

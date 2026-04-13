@@ -1,0 +1,5 @@
+goal,min_reps,max_reps,intensity,description
+muscle_gain,6,12,high,Aumento de masa muscular
+fat_loss,12,20,medium,Pérdida de grasa
+endurance,15,25,low,Resistencia física
+strength,3,6,very_high,Fuerza máxima
